@@ -4,7 +4,7 @@
 
 A first-person walkthrough of a courtyard house, modelled in Blender and built in Unreal Engine 5. You can walk around, open doors, draw the curtains and change the weather.
 
-![screenshot](docs/screenshot1.png)
+![screenshot](screenshot1.png)
 <!-- 截圖請放在 docs/ 資料夾，並修改上方檔名 -->
 
 ---
