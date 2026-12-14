@@ -63,16 +63,3 @@ A first-person walkthrough of a courtyard house, modelled in Blender and built i
 - Quixel Megascans（混凝土、木板、碎石等材質）
 - Archviz Corner Sofa、Three Drawer Nightstand 等 Fab 模型
 
----
-
-## 上傳到 GitHub 的步驟（給作者自己看，可刪）
-
-1. 在 GitHub 按右上角 **+ → New repository**，取名（例如 `courtyard-house`），選 Public，勾選 *Add a README*，建立。
-2. 在 repo 頁面點 README 旁的鉛筆圖示，把這份內容貼上，按 **Commit changes**。
-3. 截圖：在 repo 按 **Add file → Upload files**，上傳到 `docs/` 資料夾（檔名改成 `docs/screenshot1.png`），commit。
-4. 執行檔：在 repo 右側點 **Releases → Create a new release**。
-   - **Choose a tag** 輸入 `v1.0`，按建立。
-   - 標題填 `v1.0`，說明可寫這版的內容。
-   - 把 `CourtyardHouse_Win64.zip` 拖進下方附件區（單檔上限 2 GB），等上傳完成。
-   - 按 **Publish release**。
-5. 不要把 zip 直接 commit 進 repo：一般檔案上限是 100 MB，要用 Releases 上傳。
