@@ -1,5 +1,5 @@
 # 庭院住宅漫遊 Courtyard House Walkthrough
-
+# !!壓所檔案在Releases裡面!!
 以 Blender 建模、匯入 Unreal Engine 5 製作的庭院住宅，可第一人稱自由走動、開關門、拉窗簾、切換天氣。期中報告作品。
 
 A first-person walkthrough of a courtyard house, modelled in Blender and built in Unreal Engine 5. You can walk around, open doors, draw the curtains and change the weather.
